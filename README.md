@@ -8,9 +8,18 @@
 ## String
 |  |
 | ------- |
+| [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
+## Prefix Sum
+|  |
+| ------- |
+| [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
 <!---LeetCode Topics End-->
