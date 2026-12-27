@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
