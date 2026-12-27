@@ -25,9 +25,18 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
