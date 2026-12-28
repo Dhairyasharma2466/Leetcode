@@ -10,6 +10,7 @@
 |  |
 | ------- |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
+| [2942-find-words-containing-character](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -29,6 +30,7 @@
 | [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2644-find-the-maximum-divisibility-score) |
+| [2942-find-words-containing-character](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2942-find-words-containing-character) |
 ## Binary Search
 |  |
 | ------- |
