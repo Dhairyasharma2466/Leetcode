@@ -28,6 +28,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [2644-find-the-maximum-divisibility-score](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2644-find-the-maximum-divisibility-score) |
 ## Binary Search
 |  |
 | ------- |
