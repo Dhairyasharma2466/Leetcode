@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0009-palindrome-number) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
