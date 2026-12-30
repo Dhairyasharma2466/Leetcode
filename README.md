@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0009-palindrome-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
