@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -20,6 +21,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -60,4 +62,8 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
