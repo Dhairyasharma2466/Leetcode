@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0172-factorial-trailing-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
@@ -49,6 +50,7 @@
 | [0027-remove-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -80,6 +82,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Number Theory
 |  |
