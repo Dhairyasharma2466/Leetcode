@@ -47,6 +47,7 @@
 | [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
@@ -65,6 +66,7 @@
 | [0011-container-with-most-water](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0031-next-permutation) |
 ## Greedy
 |  |
 | ------- |
