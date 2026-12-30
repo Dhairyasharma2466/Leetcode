@@ -4,18 +4,21 @@
 ## Math
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
 | [2942-find-words-containing-character](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
