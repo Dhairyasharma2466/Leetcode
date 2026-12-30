@@ -31,6 +31,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [3894-traffic-signal-color](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -53,6 +54,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -86,6 +88,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Number Theory
 |  |
