@@ -9,6 +9,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
@@ -47,6 +48,7 @@
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2644-find-the-maximum-divisibility-score) |
@@ -55,6 +57,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
@@ -70,6 +73,7 @@
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
+| [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Matrix
 |  |
@@ -83,6 +87,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -95,4 +100,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0509-fibonacci-number) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
