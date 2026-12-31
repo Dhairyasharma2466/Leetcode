@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0172-factorial-trailing-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
@@ -59,6 +60,7 @@
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
@@ -79,6 +81,7 @@
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0031-next-permutation) |
+| [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 ## Greedy
 |  |
 | ------- |
