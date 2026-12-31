@@ -132,4 +132,8 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
