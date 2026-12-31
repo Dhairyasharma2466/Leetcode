@@ -15,6 +15,7 @@
 | [0342-power-of-four](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
 ## Prefix Sum
 |  |
@@ -57,6 +59,7 @@
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
+| [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -117,4 +120,16 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
