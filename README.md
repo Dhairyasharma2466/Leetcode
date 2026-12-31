@@ -62,6 +62,7 @@
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0283-move-zeroes) |
@@ -89,6 +90,7 @@
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0283-move-zeroes) |
 ## Greedy
@@ -99,6 +101,7 @@
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Matrix
@@ -159,4 +162,12 @@
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
