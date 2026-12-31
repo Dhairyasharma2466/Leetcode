@@ -19,6 +19,7 @@
 | [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/3099-harshad-number) |
@@ -69,6 +70,7 @@
 | [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1672-richest-customer-wealth](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1672-richest-customer-wealth) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2644-find-the-maximum-divisibility-score](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2644-find-the-maximum-divisibility-score) |
 | [2942-find-words-containing-character](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2942-find-words-containing-character) |
@@ -110,6 +112,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -148,4 +151,12 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
