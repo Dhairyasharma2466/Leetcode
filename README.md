@@ -83,6 +83,7 @@
 | [0035-search-insert-position](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
@@ -172,4 +173,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
