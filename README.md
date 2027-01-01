@@ -84,6 +84,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0704-binary-search) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
@@ -177,4 +178,5 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
