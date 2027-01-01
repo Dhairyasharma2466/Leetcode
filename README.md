@@ -42,6 +42,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0877-stone-game) |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2222-number-of-ways-to-select-buildings) |
@@ -65,6 +66,7 @@
 | [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0118-pascals-triangle) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0283-move-zeroes) |
