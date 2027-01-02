@@ -72,6 +72,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0283-move-zeroes) |
@@ -120,6 +121,7 @@
 | [0016-3sum-closest](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Matrix
@@ -155,6 +157,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 ## Minimax
 |  |
@@ -193,4 +196,16 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
