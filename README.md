@@ -7,6 +7,7 @@
 | [0007-reverse-integer](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0066-plus-one) |
 | [0172-factorial-trailing-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0231-power-of-two) |
@@ -65,6 +66,7 @@
 | [0048-rotate-image](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0066-plus-one](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0088-merge-sorted-array) |
