@@ -71,6 +71,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0283-move-zeroes) |
@@ -91,6 +92,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
@@ -105,6 +107,7 @@
 | [0031-next-permutation](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Dhairyasharma2466/Leetcode/tree/master/0283-move-zeroes) |
 ## Greedy
